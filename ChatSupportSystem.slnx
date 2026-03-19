@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ChatSupportSystem.Application/ChatSupportSystem.Application.csproj" />
+  <Project Path="ChatSupportSystem.Domain/ChatSupportSystem.Domain.csproj" />
+  <Project Path="ChatSupportSystem.Tests/ChatSupportSystem.Tests.csproj" />
+  <Project Path="ChatSupportSystem/ChatSupportSystem.csproj" />
+</Solution>
